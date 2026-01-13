@@ -1,0 +1,6 @@
+@Medi_central_HostAddress = http://localhost:5090
+
+GET {{Medi_central_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
